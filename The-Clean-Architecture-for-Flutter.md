@@ -1,5 +1,7 @@
 # The Clean Architecture for Flutter
+[GitHub Repository](https://github.com/ShadyBoukhary/flutter_clean_architecture)
 
+[Pub Package](https://pub.dev/packages/flutter_clean_architecture)
 ## Introduction
 It is architecture based on the book and blog by Uncle Bob. It is a combination of concepts taken from the Onion Architecture and other architectures. The main focus of the architecture is separation of concerns and scalability. It consists of four main modules: `App`, `Domain`, `Data`, and `Device`.
 
